@@ -1,13 +1,114 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>My Admin Panel</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin Dashboard</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
+}
+header {
+  background: #192538;
+  padding: 20px;
+  font-size: 22px;
+  font-weight: bold;
+}
+.container {
+  padding: 20px;
+}
+h2 {
+  color: #60a5fa;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+}
+.card p {
+  color: #94a3b8;
+}
+.card h2 {
+  color: white;
+}
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+}
+.menu button {
+  background: #2563eb;
+  color: white;
+  border: 0;
+  padding: 13px;
+  border-radius: 8px;
+}
+table {
+  width: 100%;
+  margin-top: 20px;
+  background: #1e293b;
+  border-radius: 10px;
+  padding: 12px;
+}
+</style>
 </head>
+
 <body>
 
-    <h1>Welcome to Admin Panel</h1>
-    <p>My First Dashboard</p>
+<header>MY ADMIN PANEL</header>
+
+<div class="container">
+
+<h2>Dashboard</h2>
+<p>Welcome, Admin!</p>
+
+<div class="cards">
+
+<div class="card">
+<p>Total Users</p>
+<h2>120</h2>
+</div>
+
+<div class="card">
+<p>Active Users</p>
+<h2>85</h2>
+</div>
+
+<div class="card">
+<p>Total Orders</p>
+<h2>45</h2>
+</div>
+
+<div class="card">
+<p>Messages</p>
+<h2>12</h2>
+</div>
+
+</div>
+
+<div class="menu">
+<button onclick="alert('Dashboard opened')">Dashboard</button>
+<button onclick="alert('User Management')">Users</button>
+<button onclick="alert('Settings opened')">Settings</button>
+</div>
+
+<h2>Recent Activity</h2>
+<p>Your dashboard is ready!</p>
+
+</div>
 
 </body>
 </html>
